@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "alert-operation-476713-r9",
+  "private_key_id": "b1872055c1027380b51c9172840371bb8c7995ca",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDPVCrmkD701z5B\nNxdGz9pHRMQ6vV9KmTpzO4FHT6MV4n/YbsDvIXuqsm46HYn87sspxZLr/wisQTLr\ncpwqZnSk5TP7wh5RTnav7/v8Ldv9NySIKiT/ULPXWZc4ec1ZXymKCh2cuPudXo8t\nvPqjFyQqU2WL5Kwjd6N4V0tqj0Yb2zO/YybF1F0AsErgGnsEzRXQkd6Z7NDYXqoa\nMZBHdB4+FW9bfQlnEZf3v1PNPvkeyJRSpuk51Dp3i6z6c8Hezis5+XTTRT/CERc3\ntJBiJ2FJCILAqehXBJl4otFpwAO+TS6MI35EF7fGBv9g543o7MmNp7AAVoS+s9nt\n/rIqlULnAgMBAAECggEAAnqqLKmgPG3vzk3UrGxt2sOlaQ0R/PgKF+NSmhdcsYqi\nJroO+o0MR9qXBiuLloewduZoPwQvXAfyOO3c6jDhcjCqHMznGefLSYf1cRWHTObX\nkVKXsKnhYfuDRbycdQDLTrLs7w594RWGtsWiEEiFjoVYGy0igHtnbAKh4eX8BkyP\nilU51zZWwTFD1oP9VlCZCG7xIc8W21LLLaFnQYlwJ706i2YftSneAdgNQ/DnKVt3\nao1hsA9zOh3uqb56iBAaAtM0+Rehhk72Kkd3yPgHqJoLcGuGhbPINpRIswm1BdZu\nfil74YEROgEv5ju1jFhHZrmtfY62VxZCGGzr40HHGQKBgQDwtPrGqG0OLSeTT7dK\n+9NB/v5cZ0asWRFsPh6dCpaqGqIc9uH4BU0ETi+S/dN+jQ0p9tHkCzsVSPvLhjVo\n0r9ahsyB8BxMH1z4/jKgc8ybw5rZ4SR3kME5irtesp05Srk33F70BMwqZW8R24xb\nwQknQXXUU11qIb0QJpkv0Hv3swKBgQDcgE2IJu1csxQWCw3B2RXqkQNDO2WSO3f6\n+L1mWpVAW58AvQYSYH2+HWaqfXrMenE6AWkkEj3pG3RLZpYF5Wm2zt8MtJNacoY6\nyLVr0FyGz+WklWD7NTs8UC2XTlwn6zVW3DPPuQ0HT3i1MkrTL61FoYnhJvjra6jD\ndS3fgN0t/QKBgEGxQtfA07KQxEJB+UYvoCJc01KopPMYg9bExVoar6/RAPlir50e\n5TwNkpJNT9Ez8anIQNQ59HAEsSOEh0MKcUrlix7TRwXHcXpK9cowkGDaa4KXHXq8\nON/ZavWXTa17JT2HmSqDvKy9biizgITyE+twxBWkgtQaTR0BS8Fu5sZdAoGADE61\nBSZ3FTeBpYFUcT92s7MIZZZJIxJirgV4POBNeFwk0du7HQd5vUTS2C1Mz2D+NOij\nP7os7nfz08mUEhwt/GArnv/tQZ0m1N0jEzN8FqJABSG5WgwslD89bDaZejjsrz53\nPd7sVT4gVKzL9GGy4DIWChUsy6ckslQ2DUWaEtkCgYAlhfeFfDsBpU5kMvKz/sY9\ntZeyVcQbsoyheWFEf6pTz56t9vPFCVZXTiNrCYr9ble2SHVTVzmOQvcsDSftFsIF\nQGDjHTBRG5q4j7ZqmwRFvihdxMOTX2irzPxRuPieWBB6Oow+D4NqPxhqKdLGDx0s\nfGIxkNE5rb/AX0ilCF9uYQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "tickets-service@alert-operation-476713-r9.iam.gserviceaccount.com",
+  "client_id": "114657870847585075724",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/tickets-service%40alert-operation-476713-r9.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
